@@ -46,7 +46,7 @@ export default function ResumePage() {
           </button>
 
           <a
-            href="/resume.pdf"
+            href="/Mahad_Khan_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold dark:bg-slate-900 bg-slate-100 border dark:border-[#1e263d] border-slate-200 dark:hover:text-cyan-400 hover:text-blue-600 transition-colors"
@@ -58,7 +58,7 @@ export default function ResumePage() {
 
           {/* Prominent Download Button */}
           <a
-            href="/resume.pdf"
+            href="/Mahad_Khan_Resume.pdf"
             download="Mahad_Khan_Resume.pdf"
             className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider dark:bg-gradient-to-r dark:from-cyan-500 dark:to-blue-600 dark:text-black bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-sm hover:opacity-95 transition-all cursor-pointer"
           >
@@ -72,7 +72,7 @@ export default function ResumePage() {
       <main className="flex-1 w-full max-w-7xl mx-auto p-2 sm:p-4 md:p-6 flex flex-col">
         <div className="w-full flex-1 rounded-2xl overflow-hidden border dark:border-[#1e263d] border-slate-200 dark:bg-[#0c0f18] bg-white shadow-xl min-h-[75vh] flex flex-col">
           <iframe
-            src="/resume.pdf#toolbar=1&navpanes=0"
+            src="/Mahad_Khan_Resume.pdf#toolbar=1&navpanes=0"
             className="w-full flex-1 min-h-[80vh] border-0"
             title="Mahad Khan Resume Viewer"
           />
@@ -81,7 +81,7 @@ export default function ResumePage() {
           <div className="p-3 text-center border-t dark:border-[#1e263d] border-slate-200 text-xs dark:text-slate-400 text-slate-600 flex flex-wrap items-center justify-center gap-2">
             <span>Having trouble previewing on mobile?</span>
             <a
-              href="/resume.pdf"
+              href="/Mahad_Khan_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="font-bold dark:text-cyan-400 text-blue-600 underline"
@@ -90,7 +90,7 @@ export default function ResumePage() {
             </a>
             <span>or</span>
             <a
-              href="/resume.pdf"
+              href="/Mahad_Khan_Resume.pdf"
               download="Mahad_Khan_Resume.pdf"
               className="font-bold dark:text-cyan-400 text-blue-600 underline"
             >
