@@ -55,7 +55,7 @@ export default function Hero() {
             {/* Main Heading */}
             <div className="space-y-3">
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-none dark:text-white text-slate-900">
-                Architecting <br />
+                Engineering <br />
                 <span className="dark:text-transparent dark:bg-clip-text dark:bg-gradient-to-r dark:from-cyan-400 dark:via-blue-400 dark:to-purple-400 text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600">
                   Full Stack & AI Systems
                 </span>

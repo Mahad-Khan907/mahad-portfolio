@@ -46,7 +46,7 @@ export default function Services() {
       icon: FaBrain,
       iconBg: "dark:bg-amber-950/60 bg-amber-50 dark:text-amber-400 text-amber-600 border dark:border-amber-500/30 border-amber-200",
       description:
-        "Architecting autonomous multi-agent swarms, deterministic workflow pipelines, and PCAOF-certified LLM systems.",
+        "Engineering autonomous multi-agent swarms, deterministic workflow pipelines, and PCAOF-certified LLM systems.",
       tags: ["PCAOF Certified", "Agentic AI", "Python", "Workflows"],
     },
     {
