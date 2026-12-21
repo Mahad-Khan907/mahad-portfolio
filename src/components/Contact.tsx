@@ -17,7 +17,7 @@ export default function Contact() {
   const [errorMessage, setErrorMessage] = useState("");
   const [copied, setCopied] = useState(false);
 
-  const emailAddress = "mahadkhan9907@gmail.com";
+  const emailAddress = "mahadkhan.builds@gmail.com";
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(emailAddress);
@@ -119,7 +119,7 @@ export default function Contact() {
                   <span className="text-sm font-bold dark:text-white text-slate-900 block truncate">
                     Mahad_Khan_Resume.pdf
                   </span>
-                  <span className="text-[11px] text-slate-500 font-mono truncate block">Full Stack & AI Architect</span>
+                  <span className="text-[11px] text-slate-500 font-mono truncate block">Full Stack & AI Engineer</span>
                 </div>
                 <a
                   href="/resume"

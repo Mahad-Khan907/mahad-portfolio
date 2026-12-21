@@ -8,13 +8,13 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Mahad Khan | Full Stack Developer & Certified AI Architect (PCAOF)",
+  title: "Mahad Khan | Full Stack Developer & Certified AI Engineer (PCAOF)",
   description:
-    "Official portfolio of Mahad Khan — Full Stack Software Developer and Certified AI Architect (PCAOF). Specializing in Next.js, React, TypeScript, AI Agent Systems, and Cloud Native Architectures.",
+    "Official portfolio of Mahad Khan — Full Stack Software Developer and Certified AI Engineer (PCAOF). Specializing in Next.js, React, TypeScript, AI Agent Systems, and Cloud Native Architectures.",
   keywords: [
     "Mahad Khan",
     "Full Stack Developer",
-    "AI Architect",
+    "AI Engineer",
     "PCAOF Certified",
     "Panaversity",
     "Next.js Developer",

@@ -56,7 +56,7 @@ export default function Navbar() {
                 Mahad<span className="dark:text-cyan-400 text-blue-600">.</span>
               </span>
               <span className="block text-[9px] sm:text-[10px] font-mono tracking-widest dark:text-slate-400 text-slate-500 uppercase font-semibold">
-                Full Stack & AI Architect
+                Full Stack & AI Engineer
               </span>
             </div>
           </a>

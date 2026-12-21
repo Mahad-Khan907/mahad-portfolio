@@ -19,7 +19,7 @@ export async function POST(req: Request) {
     if (!user || !pass) {
       console.error("Missing GMAIL_USER or GMAIL_PASS environment variables.");
       return NextResponse.json(
-        { error: "Email service is not configured. Please contact directly at kmahad902@gmail.com." },
+        { error: "Email service is not configured. Please contact directly at mahadkhan.builds@gmail.com." },
         { status: 500 }
       );
     }
@@ -153,7 +153,7 @@ export async function POST(req: Request) {
           <!-- Footer -->
           <tr>
             <td style="background-color: #f8fafc; border-top: 1px solid #e2e8f0; padding: 16px 20px; text-align: center; font-size: 11px; color: #94a3b8; line-height: 1.5;">
-              Mahad Khan Portfolio Engine &bull; Full Stack Developer & AI Architect<br />
+              Mahad Khan Portfolio Engine &bull; Full Stack Developer & AI Engineer<br />
               Secure SMTP Transmission via Node.js
             </td>
           </tr>

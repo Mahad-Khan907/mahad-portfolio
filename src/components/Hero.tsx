@@ -11,7 +11,7 @@ export default function Hero() {
 
   const snippetCode = `const softwareArchitect: EngineerProfile = {
   name: "Mahad Khan",
-  role: "Full Stack Developer + AI Architect",
+  role: "Full Stack Developer + AI Engineer",
   certification: "PCAOF (Panaversity Certified Agentic & Orchestrated Foundations)",
   program: "Governor House Information Technology ( IT )",
   coreStack: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "Sanity CMS"],
@@ -43,7 +43,7 @@ export default function Hero() {
             <div className="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2">
               <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full dark:bg-cyan-950/70 dark:border-cyan-500/40 dark:text-cyan-300 bg-blue-50 border border-blue-200 text-blue-700 text-xs font-mono font-semibold shadow-xs">
                 <FaShieldAlt className="text-amber-400 text-xs" />
-                <span>PCAOF Certified AI Architect</span>
+                <span>PCAOF Certified AI Engineer</span>
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
               </span>
 
@@ -67,7 +67,7 @@ export default function Hero() {
 
             {/* Description */}
             <p className="dark:text-slate-400 text-slate-600 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
-              Full Stack Software Developer and <strong className="dark:text-cyan-400 text-blue-600 font-semibold">Certified AI Architect (PCAOF by Panaversity)</strong>. Dedicated to building modern, high-performance web applications and intelligent AI systems. I focus on creating clean, end-to-end digital solutions that turn ideas into impactful reality and deliver great user experiences.
+              Full Stack Software Developer and <strong className="dark:text-cyan-400 text-blue-600 font-semibold">Certified AI Engineer (PCAOF by Panaversity)</strong>. Dedicated to building modern, high-performance web applications and intelligent AI systems. I focus on creating clean, end-to-end digital solutions that turn ideas into impactful reality and deliver great user experiences.
             </p>
 
             {/* Buttons */}
@@ -158,7 +158,7 @@ export default function Hero() {
                     </span>
                   </div>
                   <p className="text-xs dark:text-cyan-400 text-blue-600 font-mono font-semibold mt-0.5 truncate">
-                    Full Stack Developer & AI Architect
+                    Full Stack Developer & AI Engineer
                   </p>
                   <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 mt-1.5 text-[11px] sm:text-xs dark:text-slate-400 text-slate-500 font-mono">
                     <span>Karachi, Pakistan</span>
@@ -219,7 +219,7 @@ export default function Hero() {
               <div className="p-4 sm:p-5 dark:text-slate-300 text-slate-800 leading-relaxed overflow-x-auto dark:bg-[#080b13] bg-slate-50/50">
                 <p><span className="dark:text-purple-400 text-indigo-600 font-bold">const</span> <span className="dark:text-cyan-300 text-blue-600">softwareArchitect</span>: <span className="dark:text-yellow-300 text-emerald-700 font-semibold">EngineerProfile</span> = &#123;</p>
                 <p className="pl-4">name: <span className="text-emerald-500 dark:text-emerald-400">"Mahad Khan"</span>,</p>
-                <p className="pl-4">title: <span className="text-emerald-500 dark:text-emerald-400">"Full Stack Developer + AI Architect"</span>,</p>
+                <p className="pl-4">title: <span className="text-emerald-500 dark:text-emerald-400">"Full Stack Developer + AI Engineer"</span>,</p>
                 <p className="pl-4">certification: <span className="text-emerald-500 dark:text-emerald-400">"PCAOF Certified (Panaversity)"</span>,</p>
                 <p className="pl-4">coreTech: [<span className="dark:text-cyan-300 text-blue-600">"Next.js"</span>, <span className="dark:text-cyan-300 text-blue-600">"React"</span>, <span className="dark:text-cyan-300 text-blue-600">"TypeScript"</span>, <span className="dark:text-cyan-300 text-blue-600">"Agentic AI"</span>],</p>
                 <p className="pl-4">status: <span className="text-emerald-500 dark:text-emerald-400">"Available for Production Deployments"</span></p>

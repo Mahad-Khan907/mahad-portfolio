@@ -45,7 +45,7 @@ export default function About() {
                 />
                 <div className="p-3 text-center">
                   <p className="text-sm font-bold dark:text-white text-slate-900">Mahad Khan</p>
-                  <p className="text-xs dark:text-cyan-400 text-blue-600 font-mono mt-0.5">Full Stack Developer + AI Architect</p>
+                  <p className="text-xs dark:text-cyan-400 text-blue-600 font-mono mt-0.5">Full Stack Developer + AI Engineer</p>
                 </div>
               </div>
             </div>
@@ -64,7 +64,7 @@ export default function About() {
             </h3>
             
             <p className="dark:text-slate-300 text-slate-700 leading-relaxed text-sm sm:text-base">
-              Hello! I am <strong className="dark:text-cyan-400 text-blue-600">Mahad Khan</strong>, an accomplished Full Stack Developer and Certified AI Architect. I specialize in building responsive, modern, and performant web applications with seamless frontend user interfaces and robust backend integration.
+              Hello! I am <strong className="dark:text-cyan-400 text-blue-600">Mahad Khan</strong>, an accomplished Full Stack Developer and Certified AI Engineer. I specialize in building responsive, modern, and performant web applications with seamless frontend user interfaces and robust backend integration.
             </p>
 
             <p className="dark:text-slate-400 text-slate-600 leading-relaxed text-sm sm:text-base">
@@ -76,7 +76,7 @@ export default function About() {
                 ✓ Full Stack Developer
               </span>
               <span className="px-3 py-1 rounded-lg dark:bg-slate-900 bg-slate-100 border dark:border-slate-800 border-slate-200 dark:text-cyan-300 text-blue-700 font-semibold">
-                ✓ AI Architect
+                ✓ AI Engineer
               </span>
               <span className="px-3 py-1 rounded-lg dark:bg-slate-900 bg-slate-100 border dark:border-slate-800 border-slate-200 dark:text-cyan-300 text-blue-700 font-semibold">
                 ✓ PCAOF Certified

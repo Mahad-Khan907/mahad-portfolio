@@ -26,7 +26,7 @@ export default function Footer() {
               </span>
               <span className="text-slate-400"> / </span>
               <span className="text-[11px] dark:text-cyan-400 text-blue-600 font-semibold">
-                Full Stack Developer + AI Architect
+                Full Stack Developer + AI Engineer
               </span>
             </div>
           </div>

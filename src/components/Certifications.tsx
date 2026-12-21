@@ -89,7 +89,7 @@ export default function Certifications() {
 
             <div className="mt-8 pt-4 border-t dark:border-[#1e263d] border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs font-mono">
               <span className="dark:text-slate-400 text-slate-500">Authority: Panaversity</span>
-              <span className="dark:text-cyan-400 text-blue-600 font-bold">Credential: Certified AI Architect</span>
+              <span className="dark:text-cyan-400 text-blue-600 font-bold">Credential: Certified AI Engineer</span>
             </div>
           </motion.div>
 
