@@ -1,16 +1,17 @@
 "use client";
 
 import React, { useState } from "react";
-import { Sora } from "next/font/google";
+import { Playfair_Display } from "next/font/google";
 import { motion } from "framer-motion";
 import { useTheme } from "@/context/ThemeContext";
 import { FaGithub, FaLinkedinIn, FaFacebookF, FaSun, FaMoon, FaBars, FaTimes } from "react-icons/fa";
 import { FaDownload, FaEye } from "react-icons/fa6";
 import Link from "next/link";
 
-const sora = Sora({
+const playfair = Playfair_Display({
   subsets: ["latin"],
-  weight: ["600", "700", "800"],
+  weight: ["700", "800"],
+  style: ["italic"],
   display: "swap",
 });
 
@@ -59,8 +60,8 @@ export default function Navbar() {
               </div>
             </motion.div>
             <div className="flex flex-col leading-none">
-              <span className={`${sora.className} inline-flex items-baseline gap-[3px] text-[19px] sm:text-[22px] font-bold tracking-[-0.03em] dark:text-white text-slate-900`}>
-                <span className="transition-all duration-300 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-indigo-600 dark:group-hover:from-cyan-300 dark:group-hover:to-blue-400">
+              <span className={`${playfair.className} inline-flex items-baseline gap-[4px] text-[22px] sm:text-[26px] font-bold italic tracking-[-0.01em] dark:text-white text-slate-900`}>
+                <span className="transition-all duration-300 pr-[2px] group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-indigo-600 dark:group-hover:from-cyan-300 dark:group-hover:to-blue-400">
                   Mahad
                 </span>
                 <span
