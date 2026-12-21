@@ -1,14 +1,14 @@
 "use client";
 
 import React, { useState } from "react";
-import { Kaushan_Script } from "next/font/google";
+import { Yellowtail } from "next/font/google";
 import { motion } from "framer-motion";
 import { useTheme } from "@/context/ThemeContext";
 import { FaGithub, FaLinkedinIn, FaFacebookF, FaSun, FaMoon, FaBars, FaTimes } from "react-icons/fa";
 import { FaDownload, FaEye } from "react-icons/fa6";
 import Link from "next/link";
 
-const kaushan = Kaushan_Script({
+const yellowtail = Yellowtail({
   subsets: ["latin"],
   weight: ["400"],
   display: "swap",
@@ -59,16 +59,38 @@ export default function Navbar() {
               </div>
             </motion.div>
             <div className="flex flex-col leading-none">
-              <span className={`${kaushan.className} inline-flex items-baseline gap-[5px] text-[24px] sm:text-[28px] tracking-[0.01em] dark:text-white text-slate-900`}>
-                <span className="transition-all duration-300 pr-[2px] group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-indigo-600 dark:group-hover:from-cyan-300 dark:group-hover:to-blue-400">
-                  Mahad
+              <div className="relative inline-flex flex-col items-start">
+                <span className={`${yellowtail.className} inline-flex items-baseline gap-[4px] text-[27px] sm:text-[32px] leading-[0.95] tracking-[0.01em] dark:text-white text-slate-900`}>
+                  <span className="transition-all duration-300 pr-[2px] bg-gradient-to-r from-slate-900 via-blue-900 to-indigo-900 dark:from-white dark:via-slate-100 dark:to-cyan-200 bg-clip-text text-transparent group-hover:from-blue-600 group-hover:via-indigo-600 group-hover:to-blue-500 dark:group-hover:from-cyan-300 dark:group-hover:via-blue-400 dark:group-hover:to-indigo-400">
+                    Mahad
+                  </span>
+                  <span
+                    aria-hidden="true"
+                    className="inline-block w-[6.5px] h-[6.5px] rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 dark:from-cyan-400 dark:to-blue-500 shadow-[0_0_8px_rgba(37,99,235,0.5)] dark:shadow-[0_0_10px_rgba(34,211,238,0.75)] transition-transform duration-300 group-hover:scale-125 mb-[2px]"
+                  />
                 </span>
-                <span
+                {/* Hand-drawn brush swoosh underline */}
+                <svg
                   aria-hidden="true"
-                  className="inline-block w-[6px] h-[6px] rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 dark:from-cyan-400 dark:to-blue-500 shadow-[0_0_8px_rgba(37,99,235,0.45)] dark:shadow-[0_0_8px_rgba(34,211,238,0.65)] transition-transform duration-300 group-hover:scale-125 mb-[1px]"
-                />
-              </span>
-              <span className="mt-1 text-[9px] sm:text-[9.5px] font-mono tracking-[0.14em] dark:text-slate-400 text-slate-500 uppercase font-semibold">
+                  viewBox="0 0 110 8"
+                  fill="none"
+                  className="w-[82px] sm:w-[96px] h-[6px] -mt-[1px] ml-[2px] opacity-85 group-hover:opacity-100 transition-all duration-300"
+                >
+                  <defs>
+                    <linearGradient id="mahad-swoosh" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stopColor="#2563eb" />
+                      <stop offset="100%" stopColor="#06b6d4" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M2 5.5C28 1.5 76 1.5 108 4.2"
+                    stroke="url(#mahad-swoosh)"
+                    strokeWidth="2.4"
+                    strokeLinecap="round"
+                  />
+                </svg>
+              </div>
+              <span className="mt-1 text-[8.5px] sm:text-[9px] font-mono tracking-[0.15em] dark:text-slate-400 text-slate-500 uppercase font-semibold">
                 Full Stack &amp; AI Engineer
               </span>
             </div>
