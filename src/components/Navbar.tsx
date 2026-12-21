@@ -58,15 +58,15 @@ export default function Navbar() {
                 MK
               </div>
             </motion.div>
-            <div className="flex flex-col leading-none">
-              <div className="relative inline-flex flex-col items-start">
-                <span className={`${yellowtail.className} inline-flex items-baseline gap-[4px] text-[27px] sm:text-[32px] leading-[0.95] tracking-[0.01em] dark:text-white text-slate-900`}>
-                  <span className="transition-all duration-300 pr-[2px] bg-gradient-to-r from-slate-900 via-blue-900 to-indigo-900 dark:from-white dark:via-slate-100 dark:to-cyan-200 bg-clip-text text-transparent group-hover:from-blue-600 group-hover:via-indigo-600 group-hover:to-blue-500 dark:group-hover:from-cyan-300 dark:group-hover:via-blue-400 dark:group-hover:to-indigo-400">
+            <div className="flex flex-col leading-none overflow-visible">
+              <div className="relative inline-flex flex-col items-start overflow-visible">
+                <span className={`${yellowtail.className} inline-flex items-baseline text-[27px] sm:text-[31px] leading-[1.2] tracking-[0.01em] overflow-visible`}>
+                  <span className="inline-block px-2 -mx-2 py-0.5 pr-2.5 transition-all duration-300 bg-gradient-to-r from-slate-900 via-blue-900 to-indigo-900 dark:from-white dark:via-slate-100 dark:to-cyan-200 bg-clip-text text-transparent group-hover:from-blue-600 group-hover:via-indigo-600 group-hover:to-blue-500 dark:group-hover:from-cyan-300 dark:group-hover:via-blue-400 dark:group-hover:to-indigo-400">
                     Mahad
                   </span>
                   <span
                     aria-hidden="true"
-                    className="inline-block w-[6.5px] h-[6.5px] rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 dark:from-cyan-400 dark:to-blue-500 shadow-[0_0_8px_rgba(37,99,235,0.5)] dark:shadow-[0_0_10px_rgba(34,211,238,0.75)] transition-transform duration-300 group-hover:scale-125 mb-[2px]"
+                    className="inline-block w-[6.5px] h-[6.5px] rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 dark:from-cyan-400 dark:to-blue-500 shadow-[0_0_8px_rgba(37,99,235,0.5)] dark:shadow-[0_0_10px_rgba(34,211,238,0.75)] transition-transform duration-300 group-hover:scale-125 mb-[3px] -ml-[2px]"
                   />
                 </span>
                 {/* Hand-drawn brush swoosh underline */}
@@ -74,7 +74,7 @@ export default function Navbar() {
                   aria-hidden="true"
                   viewBox="0 0 110 8"
                   fill="none"
-                  className="w-[82px] sm:w-[96px] h-[6px] -mt-[1px] ml-[2px] opacity-85 group-hover:opacity-100 transition-all duration-300"
+                  className="w-[82px] sm:w-[96px] h-[6px] -mt-[3px] ml-[1px] opacity-85 group-hover:opacity-100 transition-all duration-300"
                 >
                   <defs>
                     <linearGradient id="mahad-swoosh" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -90,7 +90,7 @@ export default function Navbar() {
                   />
                 </svg>
               </div>
-              <span className="mt-1 text-[8.5px] sm:text-[9px] font-mono tracking-[0.15em] dark:text-slate-400 text-slate-500 uppercase font-semibold">
+              <span className="mt-[3px] text-[8.5px] sm:text-[9px] font-mono tracking-[0.15em] dark:text-slate-400 text-slate-500 uppercase font-semibold">
                 Full Stack &amp; AI Engineer
               </span>
             </div>
