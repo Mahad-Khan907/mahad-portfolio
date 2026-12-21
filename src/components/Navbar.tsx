@@ -66,7 +66,7 @@ export default function Navbar() {
                   </span>
                   <span
                     aria-hidden="true"
-                    className="inline-block w-[6.5px] h-[6.5px] rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 dark:from-cyan-400 dark:to-blue-500 shadow-[0_0_8px_rgba(37,99,235,0.5)] dark:shadow-[0_0_10px_rgba(34,211,238,0.75)] transition-transform duration-300 group-hover:scale-125 mb-[3px] ml-[4px]"
+                    className="inline-block w-[6.5px] h-[6.5px] rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 dark:from-cyan-400 dark:to-blue-500 dark:shadow-[0_0_5px_rgba(34,211,238,0.35)] transition-transform duration-300 group-hover:scale-115 mb-[3px] ml-[4px]"
                   />
                 </span>
                 {/* Hand-drawn brush swoosh underline */}
