@@ -43,20 +43,23 @@ export default function Navbar() {
             className="flex items-center gap-3 group cursor-pointer"
           >
             <motion.div
-              whileHover={{ rotate: 10, scale: 1.05 }}
-              transition={{ type: "spring", stiffness: 300 }}
-              className="w-10 h-10 rounded-xl p-[1.5px] bg-gradient-to-tr dark:from-cyan-500 dark:via-blue-600 dark:to-purple-600 from-blue-600 to-indigo-600 shadow-sm"
+              whileHover={{ scale: 1.05 }}
+              transition={{ type: "spring", stiffness: 350, damping: 20 }}
+              className="w-10 h-10 rounded-xl p-[1.5px] bg-gradient-to-tr dark:from-cyan-400 dark:via-blue-500 dark:to-indigo-500 from-blue-600 to-indigo-600 shadow-sm group-hover:shadow-md dark:group-hover:shadow-cyan-500/20 group-hover:shadow-blue-500/20 transition-shadow duration-300"
             >
-              <div className="w-full h-full dark:bg-[#080a11] bg-white rounded-[10px] flex items-center justify-center font-mono font-bold text-base dark:text-cyan-400 text-blue-600">
+              <div className="w-full h-full dark:bg-[#080a11] bg-white rounded-[10px] flex items-center justify-center font-mono font-extrabold text-[15px] tracking-tight dark:text-cyan-400 text-blue-600">
                 MK
               </div>
             </motion.div>
-            <div>
-              <span className="text-lg sm:text-xl font-extrabold tracking-tight dark:text-white text-slate-900 group-hover:text-cyan-400 transition-colors">
-                Mahad<span className="dark:text-cyan-400 text-blue-600">.</span>
+            <div className="flex flex-col leading-none">
+              <span className="text-[17px] sm:text-[19px] font-bold tracking-[-0.025em] dark:text-white text-slate-900 transition-all duration-300 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-indigo-600 dark:group-hover:from-cyan-300 dark:group-hover:to-blue-400">
+                Mahad{" "}
+                <span className="font-medium dark:text-slate-300 text-slate-600 group-hover:text-transparent">
+                  Khan
+                </span>
               </span>
-              <span className="block text-[9px] sm:text-[10px] font-mono tracking-widest dark:text-slate-400 text-slate-500 uppercase font-semibold">
-                Full Stack & AI Engineer
+              <span className="mt-1 text-[9px] sm:text-[9.5px] font-mono tracking-[0.14em] dark:text-slate-400 text-slate-500 uppercase font-semibold">
+                Full Stack &amp; AI Engineer
               </span>
             </div>
           </a>
