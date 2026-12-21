@@ -1,11 +1,18 @@
 "use client";
 
 import React, { useState } from "react";
+import { Sora } from "next/font/google";
 import { motion } from "framer-motion";
 import { useTheme } from "@/context/ThemeContext";
 import { FaGithub, FaLinkedinIn, FaFacebookF, FaSun, FaMoon, FaBars, FaTimes } from "react-icons/fa";
 import { FaDownload, FaEye } from "react-icons/fa6";
 import Link from "next/link";
+
+const sora = Sora({
+  subsets: ["latin"],
+  weight: ["600", "700", "800"],
+  display: "swap",
+});
 
 export default function Navbar() {
   const { theme, toggleTheme } = useTheme();
@@ -52,11 +59,14 @@ export default function Navbar() {
               </div>
             </motion.div>
             <div className="flex flex-col leading-none">
-              <span className="text-[17px] sm:text-[19px] font-bold tracking-[-0.025em] dark:text-white text-slate-900 transition-all duration-300 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-indigo-600 dark:group-hover:from-cyan-300 dark:group-hover:to-blue-400">
-                Mahad{" "}
-                <span className="font-medium dark:text-slate-300 text-slate-600 group-hover:text-transparent">
-                  Khan
+              <span className={`${sora.className} inline-flex items-baseline gap-[3px] text-[19px] sm:text-[22px] font-bold tracking-[-0.03em] dark:text-white text-slate-900`}>
+                <span className="transition-all duration-300 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-indigo-600 dark:group-hover:from-cyan-300 dark:group-hover:to-blue-400">
+                  Mahad
                 </span>
+                <span
+                  aria-hidden="true"
+                  className="inline-block w-[6px] h-[6px] rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 dark:from-cyan-400 dark:to-blue-500 shadow-[0_0_8px_rgba(37,99,235,0.45)] dark:shadow-[0_0_8px_rgba(34,211,238,0.65)] transition-transform duration-300 group-hover:scale-125 mb-[1px]"
+                />
               </span>
               <span className="mt-1 text-[9px] sm:text-[9.5px] font-mono tracking-[0.14em] dark:text-slate-400 text-slate-500 uppercase font-semibold">
                 Full Stack &amp; AI Engineer
