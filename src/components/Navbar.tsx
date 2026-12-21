@@ -66,7 +66,7 @@ export default function Navbar() {
                   </span>
                   <span
                     aria-hidden="true"
-                    className="inline-block w-[6.5px] h-[6.5px] rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 dark:from-cyan-400 dark:to-blue-500 shadow-[0_0_8px_rgba(37,99,235,0.5)] dark:shadow-[0_0_10px_rgba(34,211,238,0.75)] transition-transform duration-300 group-hover:scale-125 mb-[3px] -ml-[2px]"
+                    className="inline-block w-[6.5px] h-[6.5px] rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 dark:from-cyan-400 dark:to-blue-500 shadow-[0_0_8px_rgba(37,99,235,0.5)] dark:shadow-[0_0_10px_rgba(34,211,238,0.75)] transition-transform duration-300 group-hover:scale-125 mb-[3px] ml-[4px]"
                   />
                 </span>
                 {/* Hand-drawn brush swoosh underline */}
@@ -74,7 +74,7 @@ export default function Navbar() {
                   aria-hidden="true"
                   viewBox="0 0 110 8"
                   fill="none"
-                  className="w-[82px] sm:w-[96px] h-[6px] -mt-[3px] ml-[1px] opacity-85 group-hover:opacity-100 transition-all duration-300"
+                  className="w-[88px] sm:w-[104px] h-[6px] -mt-[3px] ml-[1px] opacity-85 group-hover:opacity-100 transition-all duration-300"
                 >
                   <defs>
                     <linearGradient id="mahad-swoosh" x1="0%" y1="0%" x2="100%" y2="0%">
